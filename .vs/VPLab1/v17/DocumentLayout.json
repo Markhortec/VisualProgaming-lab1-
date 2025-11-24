@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PMLS\\Desktop\\NUML\\BSCS#6\\Visual Programming\\VP-1st-Class\\VPLab1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{24D10531-3816-4471-B8BE-093426DAC164}|VPLab1\\VPLab1.csproj|C:\\Users\\PMLS\\Desktop\\NUML\\BSCS#6\\Visual Programming\\VP-1st-Class\\VPLab1\\vplab1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{24D10531-3816-4471-B8BE-093426DAC164}|VPLab1\\VPLab1.csproj|solutionrelative:vplab1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PMLS\\Desktop\\NUML\\BSCS#6\\Visual Programming\\VP-1st-Class\\VPLab1\\VPLab1\\Form1.cs",
+              "RelativeDocumentMoniker": "VPLab1\\Form1.cs",
+              "ToolTip": "C:\\Users\\PMLS\\Desktop\\NUML\\BSCS#6\\Visual Programming\\VP-1st-Class\\VPLab1\\VPLab1\\Form1.cs [Design]",
+              "RelativeToolTip": "VPLab1\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-25T10:56:16.065Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

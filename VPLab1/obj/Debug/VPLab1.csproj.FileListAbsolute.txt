@@ -1,0 +1,10 @@
+C:\Users\PMLS\Desktop\NUML\BSCS#6\Visual Programming\VP-1st-Class\VPLab1\VPLab1\bin\Debug\VPLab1.exe.config
+C:\Users\PMLS\Desktop\NUML\BSCS#6\Visual Programming\VP-1st-Class\VPLab1\VPLab1\bin\Debug\VPLab1.exe
+C:\Users\PMLS\Desktop\NUML\BSCS#6\Visual Programming\VP-1st-Class\VPLab1\VPLab1\bin\Debug\VPLab1.pdb
+C:\Users\PMLS\Desktop\NUML\BSCS#6\Visual Programming\VP-1st-Class\VPLab1\VPLab1\obj\Debug\VPLab1.csproj.AssemblyReference.cache
+C:\Users\PMLS\Desktop\NUML\BSCS#6\Visual Programming\VP-1st-Class\VPLab1\VPLab1\obj\Debug\VPLab1.Form1.resources
+C:\Users\PMLS\Desktop\NUML\BSCS#6\Visual Programming\VP-1st-Class\VPLab1\VPLab1\obj\Debug\VPLab1.Properties.Resources.resources
+C:\Users\PMLS\Desktop\NUML\BSCS#6\Visual Programming\VP-1st-Class\VPLab1\VPLab1\obj\Debug\VPLab1.csproj.GenerateResource.cache
+C:\Users\PMLS\Desktop\NUML\BSCS#6\Visual Programming\VP-1st-Class\VPLab1\VPLab1\obj\Debug\VPLab1.csproj.CoreCompileInputs.cache
+C:\Users\PMLS\Desktop\NUML\BSCS#6\Visual Programming\VP-1st-Class\VPLab1\VPLab1\obj\Debug\VPLab1.exe
+C:\Users\PMLS\Desktop\NUML\BSCS#6\Visual Programming\VP-1st-Class\VPLab1\VPLab1\obj\Debug\VPLab1.pdb
